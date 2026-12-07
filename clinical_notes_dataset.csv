@@ -1,0 +1,91 @@
+Note_ID,Clinical_Note,Label
+P001,Patient is recovering well and reports reduced pain after treatment.,Positive
+P002,Follow up scan shows complete resolution of the infection.,Positive
+P003,Blood sugar levels are well controlled with the current medication plan.,Positive
+P004,Patient reports improved appetite and better energy levels.,Positive
+P005,The wound is healing properly with no signs of complications.,Positive
+P006,Symptoms have reduced significantly since starting therapy.,Positive
+P007,Patient is stable and responding well to the prescribed treatment.,Positive
+P008,Mobility has improved and the patient can walk without assistance.,Positive
+P009,Fever has subsided and vital signs are within normal range.,Positive
+P010,Patient reports restful sleep and reduced anxiety after therapy.,Positive
+P011,Follow up examination indicates good recovery.,Positive
+P012,Breathing has improved and oxygen levels are stable.,Positive
+P013,Swelling has decreased and the affected area is healing.,Positive
+P014,Patient is feeling better and daily activities are easier.,Positive
+P015,Medication is effective and symptoms are improving.,Positive
+P016,Test results show normal levels after treatment.,Positive
+P017,Patient has regained strength and is recovering steadily.,Positive
+P018,Pain relief is satisfactory and no new symptoms are reported.,Positive
+P019,Condition has improved with continued medical care.,Positive
+P020,Patient is responding positively to rehabilitation.,Positive
+P021,Appetite is normal and nausea has resolved.,Positive
+P022,Blood pressure is controlled with the current regimen.,Positive
+P023,Patient reports less discomfort and improved movement.,Positive
+P024,Clinical examination shows a healthy wound with good healing.,Positive
+P025,"Patient is alert, comfortable and in stable condition.",Positive
+P026,Treatment has helped reduce the severity of symptoms.,Positive
+P027,Follow up results confirm that the condition has improved.,Positive
+P028,Patient is recovering without any reported adverse effects.,Positive
+P029,Inflammation has reduced and the patient feels much better.,Positive
+P030,Overall health status is improving after the intervention.,Positive
+N001,Patient developed a high fever and severe chills overnight.,Negative
+N002,Condition is getting worse despite the current treatment.,Negative
+N003,Patient reports severe pain that has increased since yesterday.,Negative
+N004,Examination shows worsening infection and spreading redness.,Negative
+N005,Breathing difficulty has increased and oxygen levels are low.,Negative
+N006,Patient is deteriorating and requires urgent medical review.,Negative
+N007,Persistent vomiting and dehydration are causing weakness.,Negative
+N008,Blood pressure remains dangerously high despite medication.,Negative
+N009,Severe swelling and redness are present around the wound.,Negative
+N010,Patient reports worsening fatigue and increasing discomfort.,Negative
+N011,Test results indicate abnormal levels requiring further attention.,Negative
+N012,Fever persists and the patient is experiencing intense chills.,Negative
+N013,Symptoms have worsened with no response to therapy.,Negative
+N014,Patient developed complications following the procedure.,Negative
+N015,Severe headache and dizziness continue to affect the patient.,Negative
+N016,Wound appears infected with discharge and increasing pain.,Negative
+N017,Patient is weak and unable to perform normal activities.,Negative
+N018,Condition remains unstable with episodes of breathlessness.,Negative
+N019,Pain is uncontrolled and medication provides little relief.,Negative
+N020,New symptoms have appeared and the patient's status declined.,Negative
+N021,Patient has a dangerously low oxygen saturation reading.,Negative
+N022,Inflammation is worsening and the affected area is painful.,Negative
+N023,Patient reports severe nausea and repeated vomiting.,Negative
+N024,Blood sugar remains high and is poorly controlled.,Negative
+N025,Clinical assessment indicates deterioration in the patient's condition.,Negative
+N026,Patient has persistent chest pain and difficulty breathing.,Negative
+N027,Severe infection is suspected due to rising temperature.,Negative
+N028,Patient is becoming weaker and recovery has stalled.,Negative
+N029,Symptoms continue to worsen after several days of treatment.,Negative
+N030,Follow up examination reveals a deteriorating clinical condition.,Negative
+U001,The physician ordered a blood test and scheduled a visit for Monday.,Neutral
+U002,Patient attended the clinic for a routine follow up appointment.,Neutral
+U003,The nurse recorded the patient's temperature and pulse rate.,Neutral
+U004,A chest X-ray was requested as part of the assessment.,Neutral
+U005,Patient was informed about the scheduled diagnostic test.,Neutral
+U006,The doctor reviewed the patient's medical history.,Neutral
+U007,Routine laboratory investigations were added to the patient record.,Neutral
+U008,The appointment was moved to the outpatient department.,Neutral
+U009,Patient details were updated in the hospital information system.,Neutral
+U010,The physician documented the consultation in the clinical record.,Neutral
+U011,A urine sample was collected for laboratory analysis.,Neutral
+U012,The next consultation is scheduled for the following week.,Neutral
+U013,The nurse provided the patient with an appointment card.,Neutral
+U014,The medical report was added to the electronic health record.,Neutral
+U015,Patient visited the department for a scheduled assessment.,Neutral
+U016,The doctor requested a repeat blood pressure measurement.,Neutral
+U017,A referral letter was prepared for the specialist clinic.,Neutral
+U018,The laboratory received the sample for routine processing.,Neutral
+U019,The patient was given information about the clinic timings.,Neutral
+U020,The consultation began after registration at the reception desk.,Neutral
+U021,The physician reviewed the report during the scheduled visit.,Neutral
+U022,A follow up appointment was entered into the hospital system.,Neutral
+U023,The nurse checked the patient's identification details.,Neutral
+U024,The medical team discussed the routine examination procedure.,Neutral
+U025,The patient record includes the date of the previous visit.,Neutral
+U026,A diagnostic scan was booked for the next available slot.,Neutral
+U027,The doctor signed the clinical notes after the consultation.,Neutral
+U028,The appointment details were confirmed by the reception staff.,Neutral
+U029,The report was sent to the department for review.,Neutral
+U030,The patient was advised about the date of the next visit.,Neutral
